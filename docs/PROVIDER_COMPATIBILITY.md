@@ -11,7 +11,7 @@ Update this table as implementations are tested. “Target” is not the same as
 | ChatGPT JSON import | Not implemented | Missing | Not run | — | Must validate against real export fixture |
 | Generic Markdown import | Not implemented | Missing | Not run | — | Role heading ambiguity |
 | Own archive JSON import/export | Not implemented | Synthetic fixture needed | Not run | — | Must round-trip IDs and relations |
-| Safari packaging | Not attempted | N/A | Not run | — | Xcode wrapper/package required |
+| Safari packaging | MV3 web-extension build succeeds; Xcode packaging not attempted | N/A | Not run | 2026-10-24 | Xcode wrapper/package required (P1-018); MV3 `optional_host_permissions` and runtime content-script registration unverified in Safari |
 
 ## Status definitions
 

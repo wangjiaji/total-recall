@@ -1,0 +1,11 @@
+node_modules/
+.output/
+.wxt/
+dist/
+coverage/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+web-ext.config.ts

@@ -1,0 +1,8 @@
+node_modules/
+.output/
+.wxt/
+pnpm-lock.yaml
+docs/
+tasks/
+PROJECT_PLAN.md
+README.md

@@ -31,6 +31,23 @@ Recommended first agent prompt:
 
 For a greenfield repository, the first implementation task is `P1-001` in `tasks/PHASE_1_BACKLOG.md`.
 
+## Development
+
+Requires Node 22+ and pnpm (version pinned in `package.json` via `packageManager`; run `corepack enable`, or prefix commands with `corepack`).
+
+```bash
+pnpm install          # also runs `wxt prepare` to generate .wxt/ types
+pnpm lint             # ESLint (strict, type-checked) + Prettier check
+pnpm typecheck        # tsc --noEmit, strict mode
+pnpm test             # Vitest unit/integration tests (no browser needed)
+pnpm build            # both targets
+pnpm build:chrome     # .output/chrome-mv3 — load unpacked at chrome://extensions
+pnpm build:safari     # .output/safari-mv3 — web extension files only
+pnpm dev              # Chrome dev mode with reload
+```
+
+All browsers build as Manifest V3 (WXT defaults Safari to MV2) so the optional-host-permission model is the same everywhere. `build:safari` produces web-extension files only; wrapping them in an Xcode app with `xcrun safari-web-extension-converter` and loading in Safari is tracked in `P1-018`.
+
 ## Decisions at a glance
 
 - Browser extension: WXT + TypeScript + React.
