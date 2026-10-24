@@ -1,0 +1,26 @@
+---
+description: Mandatory project rules for Total Recall
+alwaysApply: true
+---
+
+# Project rules
+
+- Read `README.md` and the relevant `docs/` spec before editing code.
+- Implement only the explicitly named ticket. Do not build future roadmap phases by anticipation.
+- Phase 1 is a local-only archive. Do not add an account, backend, sync, telemetry, embeddings, or LLM API calls unless a specific approved task authorizes them.
+- Use TypeScript strict mode. Avoid `any`, unsafe casts, and disabled checks; justify unavoidable boundary casts in comments.
+- Keep domain logic independent of React, browser APIs, and provider DOM selectors.
+- Keep provider-specific selectors/parsing inside capture adapters. Use a shared normalized snapshot contract.
+- Route persistent data access through repositories/use cases, not direct UI writes to Dexie tables.
+- Every DB schema change requires a Dexie migration and migration tests.
+- Every capture/import path must be idempotent and must not overwrite user-created project/tag/pin/saved-item metadata.
+- Never capture unsent prompt text, cookies, tokens, authentication data, or unrelated webpages.
+- Use only visible DOM content and documented extension APIs. Do not use private/undocumented AI-site endpoints.
+- Optional host permissions only; never add broad all-sites permissions as a shortcut.
+- Treat imported content and model output as untrusted. Never render raw HTML from them.
+- Do not log conversation text, full prompts/responses, API keys, authorization headers, or sensitive source URLs.
+- Do not make a network/API call without a user-triggered feature and explicit content scope. Phase 1 must work without network access except browsing source sites.
+- Add tests for the invariant a change is meant to protect. Never weaken/delete a test merely to make it pass.
+- Do not swallow errors or claim success before durable writes complete. Show useful typed errors at user-facing boundaries.
+- Run lint, typecheck, tests, and relevant build; report exact output and known failures honestly.
+- Keep changes small and reviewable. Do not perform unrelated refactors.
