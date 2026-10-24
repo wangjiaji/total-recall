@@ -29,7 +29,7 @@ total-recall/
 │   ├── background.ts
 │   ├── popup/                 # compact capture/status/open-library UI
 │   ├── library/               # full-tab application
-│   ├── chatgpt.content.ts     # DOM adapter entry point
+│   ├── chatgpt.content.ts     # DOM adapter entry point (runtime-registered, see §3)
 │   ├── claude.content.ts
 │   └── gemini.content.ts
 ├── src/
@@ -60,6 +60,7 @@ WXT entrypoint discovery has its own conventions. Before adding files, the codin
 ### Content scripts
 
 - Run only on explicitly supported hostnames, after the user grants the relevant optional host permission.
+- Never declare provider content scripts statically in the manifest: `content_scripts` match patterns grant host access at install time. Define them with WXT `registration: 'runtime'`, list provider hosts only in `optional_host_permissions`, and register the script with `scripting.registerContentScripts` after the user enables the provider and grants permission. Unregister on disable or permission removal, and re-check registrations on startup.
 - Extract only the visible rendered conversation content from the page DOM.
 - Do not use undocumented provider endpoints, page-internal stores, cookies, or authentication tokens.
 - Do not capture unsent text from the prompt composer.
@@ -144,6 +145,7 @@ User-selected source records
 
 - Use the WebExtension `browser` abstraction supported by the selected WXT setup; isolate any Chrome-specific APIs behind `src/platform`.
 - Request only required permissions. Prefer optional host permissions to blanket access to every website.
+- Build every target as Manifest V3 (`manifestVersion: 3` in `wxt.config.ts`). WXT defaults Safari to MV2, which has no `optional_host_permissions`. Safari support for MV3 optional host permissions and runtime content-script registration must be verified in P1-018; record gaps in `docs/PROVIDER_COMPATIBILITY.md`.
 - Make a Chrome development build the primary iterative target, but create an early Safari package/smoke-test milestone. Safari needs Xcode-based packaging/wrapping for distribution, even when most source code is shared.
 - No core business logic may depend on Chrome-specific side panel, storage, or scripting APIs without a fallback.
 

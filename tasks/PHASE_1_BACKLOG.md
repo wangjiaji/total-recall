@@ -75,6 +75,7 @@ Use one task at a time. Task acceptance criteria must be checked before proceedi
 
 ### P1-013 — Consent and optional host permissions
 - Add per-provider enable/disable setting, permission requests, explanation UI.
+- Register provider content scripts at runtime only after opt-in and permission grant; unregister on disable/permission removal (see `docs/02_ARCHITECTURE.md` §3).
 - Ensure disabled providers cannot capture.
 - Acceptance: provider permission and opt-in behavior works in Chrome; no blanket host permission.
 

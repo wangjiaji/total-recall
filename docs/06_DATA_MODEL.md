@@ -5,7 +5,7 @@ This document defines logical entities. Translate them into strict TypeScript in
 ## 1. Common rules
 
 - Use app-generated UUIDs for primary IDs.
-- Store date/time as ISO-8601 strings or numeric epoch consistently; choose one canonical representation for persisted timestamps and document it. Prefer UTC ISO strings for human-facing exports, with timezone metadata where relevant.
+- Persist every timestamp as a UTC ISO-8601 string with millisecond precision and a `Z` suffix (`new Date().toISOString()`, e.g. `2026-10-24T08:23:00.000Z`). This format sorts correctly as a string in Dexie indexes and is used unchanged in the archive. Normalize source timestamps to this format at the adapter/importer boundary; if a source time cannot be parsed, omit it and emit a warning rather than guessing.
 - Do not use mutable titles as IDs.
 - Keep original source provider IDs separate from app IDs.
 - Use normalized relationships rather than arrays that require rewriting many records, except for small immutable provenance arrays where transactionally appropriate.
@@ -20,7 +20,7 @@ This document defines logical entities. Translate them into strict TypeScript in
 ```ts
 interface Conversation {
   id: string;                    // app UUID
-  sourceProvider: 'chatgpt' | 'claude' | 'gemini' | 'deepseek' | 'other' | 'imported';
+  sourceProvider: 'chatgpt' | 'claude' | 'gemini' | 'deepseek' | 'other';  // where it came from; how is `captureMode`
   sourceConversationId?: string;
   sourceUrl?: string;
   title: string;                 // user-editable display title
@@ -40,6 +40,8 @@ interface Conversation {
   sourceMetadata?: Record<string, unknown>;
 }
 ```
+
+`sourceProvider` records the AI provider that produced the conversation; `captureMode` records how it entered the archive. A ChatGPT export import is `sourceProvider: 'chatgpt'`, `captureMode: 'import'`. Use `'other'` when the provider is unknown (e.g. a generic Markdown transcript without a recognizable source).
 
 ### Message
 
@@ -98,7 +100,7 @@ interface ConversationTag {
 }
 ```
 
-A tag's `normalizedName` should be normalized consistently for uniqueness/search (trim, case-fold; preserve original display spelling).
+A tag's `normalizedName` should be normalized consistently for uniqueness/search (trim, case-fold; preserve original display spelling). Enforce uniqueness with a unique index on `Tag.normalizedName` and a unique compound index on `ConversationTag.[conversationId+tagId]`, so repeated tag assignment, capture, or import cannot create duplicate links.
 
 ### SavedItem
 

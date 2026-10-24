@@ -13,7 +13,7 @@ Make the product valuable without any LLM API key: reliably capture/import, orga
 - Library page and small popup.
 - Opt-in capture for selected AI websites, starting with ChatGPT, Claude, and Gemini.
 - Manual capture action plus opt-in live updates for supported pages.
-- Import from ChatGPT's user-export JSON format (verify against real, user-provided test fixtures) and generic Markdown/JSON; provider importers remain modular.
+- Import from the app's own versioned JSON archive, generic Markdown transcripts, and ChatGPT's user-export JSON format (verify against real, user-provided test fixtures); provider importers remain modular. There is no "generic JSON" importer in Phase 1.
 - Local full-text search across conversation titles and message text.
 - Provider/date/project/tag filters.
 - Projects, tags, pin/archive, saved excerpts, original source links.

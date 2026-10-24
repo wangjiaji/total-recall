@@ -54,6 +54,7 @@ The real contract may differ but must preserve the core responsibilities.
 
 ## 3. Capture lifecycle
 
+0. The content script is injected only because the background registered it at runtime after the user enabled the provider and granted its optional host permission (see `docs/02_ARCHITECTURE.md` §3). It is never listed in the static manifest.
 1. On provider page load/SPA navigation, check per-provider enabled setting and host permission.
 2. Run a light detection pass to determine whether the page contains a conversation.
 3. If auto-capture is enabled, schedule a debounced extraction after visible content changes.
@@ -83,10 +84,12 @@ interface Importer {
   id: string;
   label: string;
   canParse(fileName: string, mimeType: string, sample?: unknown): boolean;
-  preview(input: File | ArrayBuffer | string): Promise<ImportPreview>;
-  parse(input: File | ArrayBuffer | string): Promise<NormalizedImport>;
+  preview(input: ArrayBuffer | string): Promise<ImportPreview>;
+  parse(input: ArrayBuffer | string): Promise<NormalizedImport>;
 }
 ```
+
+Reading a browser `File` (and checking its size before reading) happens at the UI/platform boundary; importers receive bytes or text so they stay testable without browser APIs.
 
 - Parse into normalized records; the import service handles persistence.
 - Never write to the database during preview.
@@ -116,7 +119,8 @@ Track this in `docs/PROVIDER_COMPATIBILITY.md` or an equivalent maintained table
 | Gemini web capture | Phase 1 target | Same |
 | DeepSeek web capture | Later adapter | Add only after a tested fixture and permission review |
 | ChatGPT archive import | Phase 1 target | Verify against a real export fixture supplied by developer; sanitize data before storing in tests |
-| Generic Markdown/JSON import | Phase 1 target | Deterministic role parsing and warnings |
+| Generic Markdown import | Phase 1 target | Deterministic role parsing and warnings |
+| Own versioned JSON archive import/export | Phase 1 target | Round-trip IDs and relations; runtime validation |
 | OpenAI API | Phase 2 | Current official API schema and error behavior |
 | Anthropic API | Phase 2 | Current official API schema and error behavior |
 | Gemini API | Phase 2 | Current official API schema and error behavior |

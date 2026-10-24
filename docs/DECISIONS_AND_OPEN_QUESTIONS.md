@@ -15,6 +15,11 @@
 | API key storage | Local, masked UI, honest security warning | A native companion app/OS credential storage is introduced |
 | Sync | Out of scope | Threat model and encryption/recovery design approved |
 | Product name | Undecided | Brand/domain/trademark research occurs |
+| Persisted timestamps | UTC ISO-8601 strings with `Z` suffix (`toISOString()`) | Never without a migration |
+| Provider vs. capture mode | `sourceProvider` has no `'imported'` value; unknown source is `'other'`, import is `captureMode: 'import'` | A new provider is added |
+| Manifest version | MV3 for all targets, including Safari | P1-018 finds a Safari MV3 blocker |
+| Provider content scripts | Runtime-registered after opt-in + optional host permission; never static `content_scripts` | Platform API changes |
+| TypeScript version | 6.0.x (typescript-eslint 8.72 supports `<6.1`) | typescript-eslint supports TS 7 |
 
 ## Product questions to answer through prototype use—not before starting
 
