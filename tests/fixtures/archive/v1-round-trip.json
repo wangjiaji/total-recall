@@ -1,0 +1,111 @@
+{
+  "format": "total-recall-archive",
+  "formatVersion": 1,
+  "exportedAt": "2026-10-24T08:23:00.000Z",
+  "appVersion": "0.0.1",
+  "conversations": [
+    {
+      "id": "33333333-3333-4333-8333-333333333333",
+      "sourceProvider": "chatgpt",
+      "sourceKey": "chatgpt:id:conv-1",
+      "sourceConversationId": "conv-1",
+      "sourceUrl": "https://chatgpt.com/c/conv-1",
+      "title": "Synthetic conversation",
+      "sourceTitle": "Synthetic conversation",
+      "projectId": "11111111-1111-4111-8111-111111111111",
+      "createdAt": "2026-10-24T08:00:00.000Z",
+      "updatedAt": "2026-10-24T08:23:00.000Z",
+      "firstCapturedAt": "2026-10-24T08:23:00.000Z",
+      "lastCapturedAt": "2026-10-24T08:23:00.000Z",
+      "captureMode": "live",
+      "adapterId": "fixture-adapter",
+      "adapterVersion": "1",
+      "contentHash": "fnv1a64:1741069a78c88e8a",
+      "messageCount": 2,
+      "pinned": true,
+      "archived": false,
+      "lastCaptureStatus": "ok",
+      "sourceMetadata": {
+        "origin": "fixture",
+        "nested": { "a": 1, "b": "synthetic" }
+      }
+    }
+  ],
+  "messages": [
+    {
+      "id": "44444444-4444-4444-8444-444444444444",
+      "conversationId": "33333333-3333-4333-8333-333333333333",
+      "sourceMessageId": "m-0",
+      "sequence": 0,
+      "role": "user",
+      "content": [
+        { "type": "text", "text": "Visible text" },
+        { "type": "code", "text": "const n = 1;", "language": "ts" },
+        { "type": "math", "text": "E=mc^2", "displayMode": "inline" }
+      ],
+      "normalizedText": "Visible text\nconst n = 1;\nE=mc^2",
+      "createdAt": "2026-10-24T08:00:00.000Z",
+      "contentHash": "opaque-hash-0",
+      "sourceMetadata": { "kind": "blocks" }
+    },
+    {
+      "id": "55555555-5555-4555-8555-555555555555",
+      "conversationId": "33333333-3333-4333-8333-333333333333",
+      "sourceMessageId": "m-1",
+      "sequence": 1,
+      "role": "assistant",
+      "content": [
+        {
+          "type": "attachment-ref",
+          "label": "diagram.png",
+          "url": "https://files.example.com/diagram.png?utm_source=x#part",
+          "mediaType": "image/png"
+        },
+        { "type": "unsupported", "label": "widget", "text": "not shown" }
+      ],
+      "normalizedText": "diagram.png\nnot shown",
+      "contentHash": "opaque-hash-1",
+      "isPartial": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "11111111-1111-4111-8111-111111111111",
+      "name": "Synthetic",
+      "description": "Fixture project",
+      "createdAt": "2026-10-24T08:00:00.000Z",
+      "updatedAt": "2026-10-24T08:23:00.000Z"
+    }
+  ],
+  "tags": [
+    {
+      "id": "22222222-2222-4222-8222-222222222222",
+      "name": "Pinned Topic",
+      "normalizedName": "pinned topic",
+      "colorToken": "blue",
+      "createdAt": "2026-10-24T08:00:00.000Z"
+    }
+  ],
+  "conversationTags": [
+    {
+      "id": "66666666-6666-4666-8666-666666666666",
+      "conversationId": "33333333-3333-4333-8333-333333333333",
+      "tagId": "22222222-2222-4222-8222-222222222222"
+    }
+  ],
+  "savedItems": [
+    {
+      "id": "77777777-7777-4777-8777-777777777777",
+      "kind": "excerpt",
+      "conversationId": "33333333-3333-4333-8333-333333333333",
+      "messageId": "44444444-4444-4444-8444-444444444444",
+      "title": "Excerpt",
+      "exactText": "Visible text",
+      "startOffset": 0,
+      "endOffset": 12,
+      "userNote": "synthetic note",
+      "createdAt": "2026-10-24T08:23:00.000Z",
+      "updatedAt": "2026-10-24T08:23:00.000Z"
+    }
+  ]
+}

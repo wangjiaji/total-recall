@@ -1,0 +1,27 @@
+[
+  {
+    "conversation_id": "gpt-1",
+    "gizmo_id": "g-abc",
+    "default_model_slug": "gpt-4o",
+    "title": "Custom GPT",
+    "update_time": 1700000200,
+    "current_node": "m",
+    "mapping": {
+      "m": {
+        "id": "m",
+        "parent": null,
+        "message": {
+          "id": "m",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["Use the tool"]
+          },
+          "status": "finished_successfully"
+        }
+      }
+    }
+  }
+]

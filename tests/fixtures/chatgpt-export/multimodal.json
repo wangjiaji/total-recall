@@ -1,0 +1,52 @@
+[
+  {
+    "conversation_id": "media-1",
+    "title": "Multimodal",
+    "current_node": "user-1",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "parent": null,
+        "message": null
+      },
+      "ctx": {
+        "id": "ctx",
+        "parent": "root",
+        "message": {
+          "id": "ctx",
+          "author": {
+            "role": "user_editable_context"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["profile secret"]
+          },
+          "status": "finished_successfully"
+        }
+      },
+      "user-1": {
+        "id": "user-1",
+        "parent": "ctx",
+        "message": {
+          "id": "user-1",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "multimodal_text",
+            "parts": [
+              "Look",
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-abc",
+                "width": 10,
+                "height": 10
+              }
+            ]
+          },
+          "status": "finished_successfully"
+        }
+      }
+    }
+  }
+]

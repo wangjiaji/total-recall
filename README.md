@@ -40,13 +40,16 @@ pnpm install          # also runs `wxt prepare` to generate .wxt/ types
 pnpm lint             # ESLint (strict, type-checked) + Prettier check
 pnpm typecheck        # tsc --noEmit, strict mode
 pnpm test             # Vitest unit/integration tests (no browser needed)
+pnpm test:chrome      # local macOS Chrome smoke against installed Google Chrome
 pnpm build            # both targets
 pnpm build:chrome     # .output/chrome-mv3 — load unpacked at chrome://extensions
 pnpm build:safari     # .output/safari-mv3 — web extension files only
 pnpm dev              # Chrome dev mode with reload
 ```
 
-All browsers build as Manifest V3 (WXT defaults Safari to MV2) so the optional-host-permission model is the same everywhere. `build:safari` produces web-extension files only; wrapping them in an Xcode app with `xcrun safari-web-extension-converter` and loading in Safari is tracked in `P1-018`.
+All browsers build as Manifest V3 (WXT defaults Safari to MV2) so the optional-host-permission model is the same everywhere. `pnpm package:safari` builds `.output/safari-mv3`, checks its manifest, and wraps it into an Xcode project under `.output/safari-macos`. The unpacked Chrome directory is not a loadable Safari extension. The Xcode build and Safari load steps are in `docs/09_TESTING_ACCEPTANCE.md`.
+
+`pnpm test:chrome` is the local macOS command for the Chrome procedure in `docs/09_TESTING_ACCEPTANCE.md`. It builds `.output/chrome-mv3`, then launches the installed Google Chrome at `/Applications/Google Chrome.app` with a temporary profile. It does not download Chrome for Testing, and passing it does not check off the Phase 1 release-gate smoke item.
 
 ## Decisions at a glance
 

@@ -1,0 +1,231 @@
+/* System colors follow the used color scheme. Without this, Chrome stays light while Safari follows the Mac. */
+:global(html) {
+  color-scheme: light dark;
+}
+
+:global(body) {
+  margin: 0;
+}
+
+.shell {
+  display: grid;
+  grid-template-columns: 14rem minmax(16rem, 1fr) minmax(18rem, 1.4fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100vh;
+  color: CanvasText;
+  background: Canvas;
+  font:
+    0.9375rem/1.45 system-ui,
+    sans-serif;
+}
+
+.searchRow {
+  grid-column: 1 / -1;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid GrayText;
+}
+
+.search {
+  box-sizing: border-box;
+  width: 100%;
+  font: inherit;
+  color: inherit;
+}
+
+.hint {
+  margin: 0.35rem 0 0;
+  color: GrayText;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  align-items: end;
+  margin-top: 0.75rem;
+}
+
+.filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  color: GrayText;
+  font-size: 0.8125rem;
+}
+
+.filters select,
+.filters input {
+  color: CanvasText;
+  font: inherit;
+}
+
+.snippet {
+  margin: 0.35rem 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.overflow {
+  margin: 0 0 0.5rem;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.75rem;
+  border-right: 1px solid GrayText;
+}
+
+.navButton {
+  padding: 0.4rem 0.55rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+}
+
+.navButton[aria-current='page'] {
+  font-weight: 600;
+  background: SelectedItem;
+  color: SelectedItemText;
+}
+
+.list,
+.reader {
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+  padding: 0.75rem 1rem;
+}
+
+.list {
+  border-right: 1px solid GrayText;
+}
+
+.listMessage {
+  margin: 0;
+}
+
+.listbox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.option {
+  padding: 0.55rem 0.65rem;
+  border: 1px solid GrayText;
+}
+
+.option[aria-selected='true'] {
+  border-color: Highlight;
+  background: SelectedItem;
+  color: SelectedItemText;
+}
+
+.title {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  margin: 0.3rem 0 0;
+}
+
+.shell :focus-visible {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
+
+.organizer,
+.drill,
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.organizerList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.organizerList li,
+.actions ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0 0 0.75rem;
+  padding: 0;
+}
+
+.savedText {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.messageList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.role {
+  margin: 0.75rem 0 0.25rem;
+  font-weight: 600;
+}
+
+.blockText {
+  margin: 0.25rem 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.blockPre {
+  margin: 0.25rem 0;
+  overflow: auto;
+  white-space: pre;
+}
+
+.flowBlock {
+  display: contents;
+}
+
+.mathBlock {
+  display: block;
+  margin: 0.25rem 0;
+  overflow-x: auto;
+}
+
+.attachmentImage {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.sourceUrl {
+  margin: 0.75rem 0 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.settings,
+.settingsRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.settings button {
+  font: inherit;
+  align-self: start;
+}

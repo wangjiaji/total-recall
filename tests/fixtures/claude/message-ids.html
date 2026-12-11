@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation - Claude</title>
+  </head>
+  <body>
+    <div role="feed">
+      <div role="article">
+        <div data-cds="UserMessage" data-turn-key="dup-1 dup-1">
+          <p>Same line</p>
+        </div>
+      </div>
+      <div role="article">
+        <div data-cds="UserMessage" data-turn-key="dup-2">
+          <p>Same line</p>
+        </div>
+      </div>
+      <div role="article">
+        <div data-cds="AssistantMessage" data-turn-key="alpha beta">
+          <p>Split tokens</p>
+        </div>
+      </div>
+      <div role="article">
+        <div data-cds="UserMessage" data-turn-key="shared-id">
+          <p>Shared one</p>
+        </div>
+      </div>
+      <div role="article">
+        <div data-cds="AssistantMessage" data-turn-key="shared-id">
+          <p>Shared two</p>
+        </div>
+      </div>
+      <div role="article">
+        <div data-cds="UserMessage" data-turn-key="long-id">
+          <p>Long id</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

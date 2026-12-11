@@ -39,7 +39,7 @@ Treat the agent as a developer working against a specification—not as an auton
 - Add a backend/account/sync/telemetry without a new approved spec.
 - request broad all-sites host permissions by default.
 - call undocumented/private APIs on AI websites.
-- store unsent prompt-composer text or provider authentication data.
+- store, transmit, or log unsent prompt-composer text, or store provider authentication data. The opt-in math preview may read composer text in-page to render a local preview.
 - upload the archive to an LLM without explicit user selection and confirmation.
 - hard-code provider pricing as permanent truth.
 - store raw prompts and responses in logs.

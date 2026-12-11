@@ -1,0 +1,429 @@
+[
+  {
+    "conversation_id": "images-1",
+    "title": "Many images",
+    "current_node": "m",
+    "mapping": {
+      "m": {
+        "id": "m",
+        "parent": null,
+        "message": {
+          "id": "m",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "multimodal_text",
+            "parts": [
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-0"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-1"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-2"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-3"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-4"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-5"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-6"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-7"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-8"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-9"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-10"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-11"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-12"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-13"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-14"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-15"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-16"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-17"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-18"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-19"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-20"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-21"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-22"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-23"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-24"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-25"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-26"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-27"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-28"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-29"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-30"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-31"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-32"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-33"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-34"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-35"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-36"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-37"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-38"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-39"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-40"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-41"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-42"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-43"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-44"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-45"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-46"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-47"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-48"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-49"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-50"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-51"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-52"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-53"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-54"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-55"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-56"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-57"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-58"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-59"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-60"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-61"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-62"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-63"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-64"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-65"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-66"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-67"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-68"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-69"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-70"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-71"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-72"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-73"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-74"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-75"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-76"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-77"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-78"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-79"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-80"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-81"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-82"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-83"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-84"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-85"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-86"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-87"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-88"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-89"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-90"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-91"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-92"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-93"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-94"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-95"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-96"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-97"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-98"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-99"
+              },
+              {
+                "content_type": "image_asset_pointer",
+                "asset_pointer": "file-service://file-100"
+              }
+            ]
+          },
+          "status": "finished_successfully"
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation</title>
+  </head>
+  <body>
+    <nav>
+      <a href="/c/other">
+        <span data-thread-title>SIDEBAR DECOY TITLE</span>
+      </a>
+      <a href="/c/abc" aria-current="page">
+        <span data-thread-title>Fixture conversation</span>
+      </a>
+      <div>user@example.test</div>
+    </nav>
+    <div data-thread-find-target>
+      <div data-turn-key="turn-1">
+        <div data-talvt-turn-state="complete">
+          <div>
+            <h4 data-conversation-role="user"><span>ROLE LABEL</span></h4>
+            <div data-chatgpt-search-message-ids="fixture-user-1">
+              <div data-user-message-bubble>
+                <div>Fixture user line</div>
+              </div>
+              <script>
+                SCRIPT DECOY
+              </script>
+              <div hidden>HIDDEN BRANCH</div>
+              <div aria-hidden="true">HIDDEN BRANCH</div>
+            </div>
+          </div>
+          <div>
+            <div data-chatgpt-search-message-ids="fixture-assistant-1 fixture-assistant-1">
+              <h4 data-conversation-role="assistant"><span>ROLE LABEL</span></h4>
+              <div
+                data-chatgpt-selection-conversation-id="abc"
+                data-chatgpt-selection-message-id="fixture-assistant-1"
+              >
+                <div data-markdown-text-style>
+                  <p>Hello <em>there</em></p>
+                  <p>Second paragraph</p>
+                </div>
+              </div>
+              <div data-block-actions data-markdown-copy>COPY CONTROL</div>
+            </div>
+          </div>
+          <div>
+            <button type="button">COPY CONTROL</button>
+          </div>
+        </div>
+      </div>
+      <div hidden>
+        <h4 data-conversation-role="user"><span>ROLE LABEL</span></h4>
+        <div data-chatgpt-search-message-ids="fixture-hidden">HIDDEN BRANCH</div>
+      </div>
+    </div>
+    <div data-composer-markdown contenteditable="true">UNSENT COMPOSER TEXT</div>
+  </body>
+</html>

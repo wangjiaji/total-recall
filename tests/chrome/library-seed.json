@@ -1,0 +1,83 @@
+{
+  "assistantToken": "zephyrlumen",
+  "exactPhrase": "amber quartz lantern",
+  "unicodeToken": "雪松",
+  "duplicateId": "conv-duplicate",
+  "assistantMessageId": "msg-newer-assistant",
+  "older": {
+    "conversation": {
+      "id": "conv-older",
+      "sourceProvider": "chatgpt",
+      "sourceKey": "chatgpt:id:older-thread",
+      "sourceConversationId": "older-thread",
+      "title": "Older thread",
+      "captureMode": "manual",
+      "contentHash": "seed-older",
+      "messageCount": 1,
+      "pinned": false,
+      "archived": false,
+      "lastCaptureStatus": "ok"
+    },
+    "messages": [
+      {
+        "id": "msg-older-user",
+        "conversationId": "conv-older",
+        "sequence": 0,
+        "role": "user",
+        "content": [{ "type": "text", "text": "User note about packing lists." }],
+        "normalizedText": "user note about packing lists",
+        "contentHash": "seed-older-user"
+      }
+    ]
+  },
+  "newer": {
+    "conversation": {
+      "id": "conv-newer",
+      "sourceProvider": "gemini",
+      "sourceKey": "gemini:id:newer-thread",
+      "sourceConversationId": "newer-thread",
+      "sourceUrl": "https://example.com/total-recall/synthetic-thread?utm_source=smoke&hl=en#reply",
+      "title": "Newer thread",
+      "captureMode": "manual",
+      "contentHash": "seed-newer",
+      "messageCount": 2,
+      "pinned": false,
+      "archived": false,
+      "lastCaptureStatus": "ok"
+    },
+    "messages": [
+      {
+        "id": "msg-newer-user",
+        "conversationId": "conv-newer",
+        "sequence": 0,
+        "role": "user",
+        "content": [{ "type": "text", "text": "Please review the sample." }],
+        "normalizedText": "please review the sample",
+        "contentHash": "seed-newer-user"
+      },
+      {
+        "id": "msg-newer-assistant",
+        "conversationId": "conv-newer",
+        "sequence": 1,
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "context before zephyrlumen amber quartz lantern 雪松 context after"
+          },
+          { "type": "code", "language": "js", "text": "const sample = 1;" },
+          { "type": "math", "text": "x^2+y^2", "displayMode": "block" },
+          {
+            "type": "math",
+            "text": "\\begin{align}\na &= b \\\\\nc &= d\n\\end{align}",
+            "displayMode": "block"
+          },
+          { "type": "text", "text": "<img src=\"x\" onerror=\"alert(1)\">" },
+          { "type": "attachment-ref", "label": "sketch", "url": "javascript:alert(1)" }
+        ],
+        "normalizedText": "context before zephyrlumen amber quartz lantern 雪松 context after",
+        "contentHash": "seed-newer-assistant"
+      }
+    ]
+  }
+}

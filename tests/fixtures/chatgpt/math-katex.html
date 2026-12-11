@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation</title>
+  </head>
+  <body>
+    <!--
+      Nesting observed 2026-11-28. The live host also had data-math-source and,
+      for display math, a hashed Display-* class. Both are omitted here so this
+      fixture exercises the KaTeX annotation fallback. TeX is synthetic.
+    -->
+    <div data-thread-find-target>
+      <div>
+        <h4 data-conversation-role="assistant"><span>ROLE LABEL</span></h4>
+        <div data-chatgpt-search-message-ids="fixture-katex">
+          <p>
+            See
+            <span class="katex">
+              <span class="katex-mathml">
+                <math>
+                  <semantics>
+                    <mrow><mi>PAINTED GLYPH</mi></mrow>
+                    <annotation encoding="application/x-tex">x^2</annotation>
+                  </semantics>
+                </math>
+              </span>
+              <span class="katex-html" aria-hidden="true">PAINTED GLYPH</span>
+            </span>
+            end
+          </p>
+          <span class="katex-display">
+            <span class="katex">
+              <span class="katex-mathml">
+                <math display="block">
+                  <semantics>
+                    <mrow><mi>PAINTED GLYPH</mi></mrow>
+                    <annotation encoding="application/x-tex">y=x^2</annotation>
+                  </semantics>
+                </math>
+              </span>
+              <span class="katex-html" aria-hidden="true">PAINTED GLYPH</span>
+            </span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

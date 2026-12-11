@@ -26,6 +26,81 @@ export default tseslint.config(
     rules: reactHooks.configs.recommended.rules,
   },
   {
+    files: [
+      'entrypoints/popup/**/*.{ts,tsx}',
+      'entrypoints/library/**/*.{ts,tsx}',
+      'src/components/**/*.{ts,tsx}',
+    ],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              group: ['dexie', 'dexie/*', '@/src/db', '@/src/db/**', '**/db/**'],
+              message:
+                'UI must not import Dexie or src/db. Read the archive through a use case in src/features.',
+            },
+            {
+              group: ['**/load-library', '**/load-library.ts'],
+              message: 'Only entrypoints/library/App.tsx may import the library read mapper.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    files: ['entrypoints/library/App.tsx'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              group: ['dexie', 'dexie/*', '@/src/db', '@/src/db/**', '**/db/**'],
+              message:
+                'UI must not import Dexie or src/db. Read the archive through a use case in src/features.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
+    files: ['src/search/**/*.ts'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              group: [
+                'react',
+                'react-dom',
+                'react/*',
+                'wxt',
+                'wxt/*',
+                '#imports',
+                '@wxt-dev/*',
+                '@wxt-dev/**',
+                'dexie',
+                'dexie/*',
+                '@/src/db',
+                '@/src/db/**',
+                '**/db/**',
+                '**/features/**',
+                '**/components/**',
+              ],
+              message:
+                'Search code must stay independent of React, Dexie, WXT, and UI or feature modules.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
     files: ['src/domain/**/*.ts'],
     rules: {
       'no-restricted-imports': [
@@ -46,7 +121,11 @@ export default tseslint.config(
     languageOptions: { globals: { ...globals.node } },
   },
   {
-    files: ['**/*.js'],
+    files: ['tests/chrome/**/*.mjs', 'scripts/**/*.mjs'],
+    languageOptions: { globals: { ...globals.node } },
+  },
+  {
+    files: ['**/*.{js,mjs}'],
     ...tseslint.configs.disableTypeChecked,
   },
 );

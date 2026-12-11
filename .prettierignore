@@ -1,8 +1,11 @@
 node_modules/
 .output/
 .wxt/
+.superpowers/
 pnpm-lock.yaml
 docs/
 tasks/
 PROJECT_PLAN.md
 README.md
+tests/chrome/report.md
+tests/fixtures/markdown/

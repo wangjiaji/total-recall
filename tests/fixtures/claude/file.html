@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation - Claude</title>
+  </head>
+  <body>
+    <div role="feed">
+      <div role="article">
+        <div data-cds="UserMessage" data-turn-key="file-clean">
+          <div data-cds="MessageAttachmentsImage" data-testid="file-thumbnail">
+            <img alt="" src="https://cdn.example/fixture.png" />
+            <span>fixture.png</span>
+          </div>
+        </div>
+      </div>
+      <div role="article">
+        <div data-cds="UserMessage" data-turn-key="file-rejected">
+          <div data-cds="MessageAttachmentsImage" data-testid="file-thumbnail">
+            <img alt="" src="https://cdn.example/signed.png?sig=fixture-signed" />
+            <span>signed.png</span>
+          </div>
+          <div data-cds="MessageAttachmentsImage" data-testid="file-thumbnail">
+            <img alt="" src="https://cdn.example/fragment.png#fixture-fragment" />
+            <span>fragment.png</span>
+          </div>
+          <div data-cds="MessageAttachmentsImage" data-testid="file-thumbnail">
+            <img alt="" src="data:image/png,fixture-data" />
+            <span>data.png</span>
+          </div>
+          <div data-cds="MessageAttachmentsImage" data-testid="file-thumbnail">
+            <img alt="" src="https://fixture-user:fixture-secret@cdn.example/secret.png" />
+            <span>secret.png</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation - Claude</title>
+  </head>
+  <body>
+    <!--
+      Sanitized 2026-11-13. Opening the document card mounted a same-origin
+      shell whose nested preview iframe was sandboxed and not readable.
+      The live frame host is omitted here.
+    -->
+    <div role="feed">
+      <div role="article">
+        <div
+          data-cds="AssistantMessage"
+          data-testid="assistant-message"
+          data-turn-key="fixture-artifact"
+        >
+          <div data-cds="Card" data-file-row-card>
+            <span data-artifact-mark="document"></span>
+            <span data-cds="CardLink" data-testid="frame-card-open">fixture.md</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <iframe sandbox src="https://fixture.example/preview" title="Fixture preview"></iframe>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation - Claude</title>
+  </head>
+  <body>
+    <nav data-testid="sidebar">
+      <a href="/chat/other">SIDEBAR DECOY TITLE</a>
+      <a href="/chat/abc" aria-current="page">Fixture conversation</a>
+      <div>user@example.test</div>
+    </nav>
+    <div data-testid="transcript-list">
+      <div role="feed">
+        <div role="article">
+          <div data-cds="UserMessage" data-turn-key="fixture-user-1">
+            <div data-cds="MessageAttachments" data-find-omitted="">
+              <div data-cds="MessageAttachmentsImage" data-testid="file-thumbnail">
+                <img alt="" src="blob:https://claude.ai/fixture-image" />
+                <span>fixture.png</span>
+              </div>
+            </div>
+            <div data-testid="user-message">
+              <p>Fixture user line</p>
+            </div>
+            <div data-testid="user-message-actions" role="toolbar">COPY CONTROL</div>
+            <script>
+              SCRIPT DECOY
+            </script>
+            <div hidden>HIDDEN BRANCH</div>
+            <div aria-hidden="true">HIDDEN BRANCH</div>
+          </div>
+        </div>
+        <div role="article">
+          <div
+            data-cds="AssistantMessage"
+            data-is-streaming="false"
+            data-turn-key="fixture-assistant-1"
+          >
+            <h3 data-find-omitted="">FIND OMITTED</h3>
+            <div data-cds="TurnStatus" data-closed="" data-state="done">TURN STATUS</div>
+            <div data-transcript-engine-root="">
+              <div data-cds="Prose">
+                <div data-perf-reply-text="">
+                  <p>Hello <em>there</em></p>
+                  <p>Second paragraph</p>
+                </div>
+              </div>
+            </div>
+            <div data-testid="paper-finch-chip" role="group">SUGGESTED ACTIONS</div>
+            <div data-testid="message-actions" role="toolbar">COPY CONTROL</div>
+            <div data-cds="MessageActions">MESSAGE ACTIONS</div>
+          </div>
+        </div>
+        <div aria-hidden="true">
+          <div role="article">
+            <div data-cds="UserMessage" data-turn-key="fixture-hidden">
+              <p>HIDDEN BRANCH</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div data-testid="chat-input" contenteditable="true">UNSENT COMPOSER TEXT</div>
+  </body>
+</html>

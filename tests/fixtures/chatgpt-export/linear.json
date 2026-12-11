@@ -1,0 +1,50 @@
+[
+  {
+    "conversation_id": "linear-1",
+    "id": "linear-1",
+    "title": "Linear notes",
+    "create_time": 1700000000,
+    "update_time": 1700000100,
+    "default_model_slug": "gpt-4o",
+    "current_node": "m2",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "parent": null,
+        "message": null
+      },
+      "m2": {
+        "id": "m2",
+        "parent": "m1",
+        "message": {
+          "id": "m2",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["Hi"]
+          },
+          "status": "finished_successfully",
+          "create_time": 1700000002
+        }
+      },
+      "m1": {
+        "id": "m1",
+        "parent": "root",
+        "message": {
+          "id": "m1",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["Hello"]
+          },
+          "status": "finished_successfully",
+          "create_time": 1700000001
+        }
+      }
+    }
+  }
+]

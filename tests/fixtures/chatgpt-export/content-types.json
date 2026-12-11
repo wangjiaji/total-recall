@@ -1,0 +1,55 @@
+[
+  {
+    "conversation_id": "types-1",
+    "title": "Content types",
+    "current_node": "t3",
+    "mapping": {
+      "t1": {
+        "id": "t1",
+        "parent": null,
+        "message": {
+          "id": "t1",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "code",
+            "language": "python",
+            "text": "print(1)"
+          },
+          "status": "finished_successfully"
+        }
+      },
+      "t2": {
+        "id": "t2",
+        "parent": "t1",
+        "message": {
+          "id": "t2",
+          "author": {
+            "role": "tool"
+          },
+          "content": {
+            "content_type": "execution_output",
+            "text": "1"
+          },
+          "status": "finished_successfully"
+        }
+      },
+      "t3": {
+        "id": "t3",
+        "parent": "t2",
+        "message": {
+          "id": "t3",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "tether_browsing_display",
+            "text": "browser secret"
+          },
+          "status": "finished_successfully"
+        }
+      }
+    }
+  }
+]

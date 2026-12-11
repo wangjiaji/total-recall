@@ -14,7 +14,7 @@ alwaysApply: true
 - Route persistent data access through repositories/use cases, not direct UI writes to Dexie tables.
 - Every DB schema change requires a Dexie migration and migration tests.
 - Every capture/import path must be idempotent and must not overwrite user-created project/tag/pin/saved-item metadata.
-- Never capture unsent prompt text, cookies, tokens, authentication data, or unrelated webpages.
+- Never store, transmit, or log unsent composer text. The opt-in math preview may read it in-page to render a local preview. Never capture cookies, tokens, authentication data, or unrelated webpages.
 - Use only visible DOM content and documented extension APIs. Do not use private/undocumented AI-site endpoints.
 - Optional host permissions only; never add broad all-sites permissions as a shortcut.
 - Treat imported content and model output as untrusted. Never render raw HTML from them.

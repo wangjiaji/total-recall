@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation - Claude</title>
+  </head>
+  <body>
+    <!--
+      Nesting observed 2026-11-28. Display math is span.katex-display >
+      span.katex > span.katex-mathml > math[display=block] > annotation.
+      Inline math omits katex-display. katex-html is aria-hidden. TeX is synthetic.
+    -->
+    <div data-testid="transcript-list">
+      <div role="feed">
+        <div role="article">
+          <div data-cds="AssistantMessage" data-turn-key="fixture-katex">
+            <p>
+              See
+              <span class="katex">
+                <span class="katex-mathml">
+                  <math>
+                    <semantics>
+                      <mrow><mi>PAINTED GLYPH</mi></mrow>
+                      <annotation encoding="application/x-tex">x^2</annotation>
+                    </semantics>
+                  </math>
+                </span>
+                <span class="katex-html" aria-hidden="true">PAINTED GLYPH</span>
+              </span>
+              end
+            </p>
+            <span class="katex-display">
+              <span class="katex">
+                <span class="katex-mathml">
+                  <math display="block">
+                    <semantics>
+                      <mrow><mi>PAINTED GLYPH</mi></mrow>
+                      <annotation encoding="application/x-tex">y=x^2</annotation>
+                    </semantics>
+                  </math>
+                </span>
+                <span class="katex-html" aria-hidden="true">PAINTED GLYPH</span>
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

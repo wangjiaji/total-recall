@@ -7,5 +7,10 @@ export default defineConfig({
     include: ['tests/**/*.test.{ts,tsx}'],
     environment: 'node',
     restoreMocks: true,
+    setupFiles: [
+      'tests/setup/indexeddb.ts',
+      'tests/setup/testing-library.ts',
+      'tests/setup/temml-dom.ts',
+    ],
   },
 });

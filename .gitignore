@@ -9,3 +9,4 @@ coverage/
 .env.*
 !.env.example
 web-ext.config.ts
+tests/chrome/report.md

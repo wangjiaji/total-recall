@@ -1,0 +1,81 @@
+[
+  {
+    "conversation_id": "dup-1",
+    "title": "First copy",
+    "current_node": "m",
+    "mapping": {
+      "m": {
+        "id": "m",
+        "parent": null,
+        "message": {
+          "id": "m",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["first"]
+          },
+          "status": "finished_successfully"
+        }
+      }
+    }
+  },
+  {
+    "conversation_id": "broken-1",
+    "title": "Broken parent",
+    "current_node": "a",
+    "mapping": {
+      "a": {
+        "id": "a",
+        "parent": "missing",
+        "message": {
+          "id": "a",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["orphan"]
+          },
+          "status": "finished_successfully"
+        }
+      }
+    }
+  },
+  {
+    "conversation_id": "empty-1",
+    "title": "Empty chain",
+    "current_node": "root",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "parent": null,
+        "message": null
+      }
+    }
+  },
+  {
+    "conversation_id": "dup-1",
+    "id": "other-id",
+    "title": "Second copy",
+    "current_node": "m",
+    "mapping": {
+      "m": {
+        "id": "m",
+        "parent": null,
+        "message": {
+          "id": "m",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["second"]
+          },
+          "status": "finished_successfully"
+        }
+      }
+    }
+  }
+]

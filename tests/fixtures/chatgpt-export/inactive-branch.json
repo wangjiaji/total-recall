@@ -1,0 +1,59 @@
+[
+  {
+    "conversation_id": "branch-1",
+    "title": "Branched",
+    "current_node": "b",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "parent": null,
+        "message": null
+      },
+      "a": {
+        "id": "a",
+        "parent": "root",
+        "message": {
+          "id": "a",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["visible question"]
+          },
+          "status": "finished_successfully"
+        }
+      },
+      "b": {
+        "id": "b",
+        "parent": "a",
+        "message": {
+          "id": "b",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["visible answer"]
+          },
+          "status": "finished_successfully"
+        }
+      },
+      "c": {
+        "id": "c",
+        "parent": "a",
+        "message": {
+          "id": "c",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["dormant sibling"]
+          },
+          "status": "finished_successfully"
+        }
+      }
+    }
+  }
+]

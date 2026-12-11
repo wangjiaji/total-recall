@@ -1,0 +1,49 @@
+[
+  {
+    "conversation_id": "children-1",
+    "title": "With children",
+    "create_time": 1700000000,
+    "update_time": 1700000100,
+    "current_node": "m2",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "parent": null,
+        "children": ["m2"],
+        "message": null
+      },
+      "m2": {
+        "id": "m2",
+        "parent": "m1",
+        "children": ["not-a-node"],
+        "message": {
+          "id": "m2",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["second"]
+          },
+          "status": "finished_successfully"
+        }
+      },
+      "m1": {
+        "id": "m1",
+        "parent": "root",
+        "children": ["m2"],
+        "message": {
+          "id": "m1",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": ["first"]
+          },
+          "status": "finished_successfully"
+        }
+      }
+    }
+  }
+]

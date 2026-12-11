@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation - Claude</title>
+  </head>
+  <body>
+    <!--
+      Sanitized 2026-12-05. A user turn was a textbook image plus a short
+      caption. The chip was button[data-testid=file-thumbnail] > img. Alt was
+      empty and the filename lived only on aria-label. The live src was
+      same-origin with no query. fetch with credentials omit returned
+      image/webp. The stored bytes are that displayed thumbnail. The host
+      below is a stand-in.
+    -->
+    <div role="feed">
+      <div role="article">
+        <div data-cds="UserMessage" data-turn-key="fixture-thumb">
+          <button type="button" data-testid="file-thumbnail" aria-label="fixture.webp">
+            <img alt="" src="https://cdn.example/fixture.webp" />
+          </button>
+          <p>Caption line</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

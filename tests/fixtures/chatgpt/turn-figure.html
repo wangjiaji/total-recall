@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation</title>
+  </head>
+  <body>
+    <!--
+      Sanitized 2026-12-05. A plot sat between the user and assistant messages
+      of one turn, in figure > button > img. The live src was a data URL whose
+      header was application/octet-stream and whose bytes were a PNG. The
+      filename was a span in the assistant message. This file uses a 1x1
+      stand-in. The data URL is a read source and is not stored.
+    -->
+    <div data-thread-find-target>
+      <div data-turn-key="fixture-turn">
+        <h4 data-conversation-role="user"><span>ROLE LABEL</span></h4>
+        <div data-chatgpt-search-message-ids="fixture-user">
+          <p>User line</p>
+        </div>
+        <figure>
+          <button type="button">
+            <img
+              alt=""
+              src="data:application/octet-stream;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+            />
+          </button>
+          <figcaption>Fixture plot</figcaption>
+        </figure>
+        <h4 data-conversation-role="assistant"><span>ROLE LABEL</span></h4>
+        <div data-chatgpt-search-message-ids="fixture-assistant">
+          <p>fixture.png</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

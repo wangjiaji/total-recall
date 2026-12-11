@@ -1,0 +1,50 @@
+/* System colors follow the used color scheme. Without this, Chrome stays light while Safari follows the Mac. */
+:global(html) {
+  color-scheme: light dark;
+}
+
+:global(body) {
+  margin: 0;
+}
+
+.popup {
+  box-sizing: border-box;
+  min-width: 16rem;
+  margin: 0;
+  padding: 1rem;
+  font:
+    0.875rem/1.4 system-ui,
+    sans-serif;
+  color: CanvasText;
+  background: Canvas;
+}
+
+.title {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+}
+
+.privacy {
+  margin: 0 0 1rem;
+}
+
+.provider,
+.access,
+.result {
+  margin: 0.75rem 0 0;
+}
+
+.capture,
+.open {
+  font: inherit;
+  margin-top: 0.75rem;
+}
+
+.error {
+  margin: 0.75rem 0 0;
+}
+
+.popup :focus-visible {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}

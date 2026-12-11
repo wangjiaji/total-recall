@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Math block - Google Gemini</title>
+  </head>
+  <body>
+    <!--
+      Observed 2026-11-28. div.math-block[data-math] contains span.katex-display
+      > span.katex > span.katex-mathml > math[display=block] > annotation.
+      katex-html is aria-hidden. TeX is synthetic.
+    -->
+    <div class="conversation-container">
+      <model-response>
+        <message-content>
+          <div class="markdown">
+            <div class="math-block" data-math="y=x^2">
+              <span class="katex-display">
+                <span class="katex">
+                  <span class="katex-mathml">
+                    <math display="block">
+                      <semantics>
+                        <mrow><mi>PAINTED GLYPH</mi></mrow>
+                        <annotation encoding="application/x-tex">y=x^2</annotation>
+                      </semantics>
+                    </math>
+                  </span>
+                  <span class="katex-html" aria-hidden="true">PAINTED GLYPH</span>
+                </span>
+              </span>
+            </div>
+          </div>
+        </message-content>
+      </model-response>
+    </div>
+  </body>
+</html>

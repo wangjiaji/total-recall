@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation</title>
+  </head>
+  <body>
+    <!--
+      Sanitized 2026-11-13. A user turn held figure > figcaption + button > img.
+      The live src was a data URL whose header was application/octet-stream and
+      whose bytes were a PNG. fetch of that data URL failed. Decoding the data
+      URL in the page returned the bytes. This file uses a 1x1 stand-in.
+    -->
+    <div data-thread-find-target>
+      <div data-turn-key="fixture-image">
+        <h4 data-conversation-role="user"><span>ROLE LABEL</span></h4>
+        <div data-chatgpt-search-message-ids="fixture-image">
+          <figure>
+            <figcaption>fixture.png</figcaption>
+            <button type="button" aria-label="View fixture">
+              <img
+                alt="fixture.png"
+                src="data:application/octet-stream;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+              />
+            </button>
+          </figure>
+        </div>
+        <h4 data-conversation-role="assistant"><span>ROLE LABEL</span></h4>
+      </div>
+    </div>
+  </body>
+</html>

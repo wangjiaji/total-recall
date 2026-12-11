@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fixture conversation - Google Gemini</title>
+  </head>
+  <body>
+    <!--
+      Sanitized 2026-12-05. A plot sat in full-width-image > div > img inside
+      message-content. The live host was a Google user-content image host
+      with no query. A page fetch with credentials omit threw TypeError.
+      Canvas export throws SecurityError. The service-worker fetch, with
+      credentials omit and redirect error, was not run, so its HTTP status
+      without cookies is unconfirmed. That fetch is not an approved
+      discovery result.
+      Control icons are data:image/svg+xml inside a button. The filename is
+      text in a code block. The host below is a stand-in. The read URL is
+      not stored.
+    -->
+    <div class="conversation-container">
+      <model-response>
+        <message-content>
+          <full-width-image>
+            <div>
+              <img alt="Fixture plot" src="https://cdn.example/fixture.png" />
+              <button type="button">
+                <img alt="" src="data:image/svg+xml,icon" />
+                Download
+              </button>
+            </div>
+          </full-width-image>
+          <code-block><span>fixture.png</span></code-block>
+        </message-content>
+      </model-response>
+    </div>
+  </body>
+</html>
